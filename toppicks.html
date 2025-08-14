@@ -1,0 +1,200 @@
+toppicks.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookBuzz - Top Picks</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .header {
+            background-color: #d2b48c; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        .header i {
+            font-size: 20px;
+            margin-right: 10px;
+        }
+        .header a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .header span {
+            color: black;
+        }
+        .navbar {
+            display: flex;
+            align-items: center;
+            background-color: #f4f1e8;
+            padding: 10px 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #5a3e2b;
+            margin-right: 20px;
+        }
+        .logo span {
+            color: #b0835a;
+        }
+        .nav-links {
+            display: flex;
+            gap: 15px;
+            flex-grow: 1;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #5a3e2b;
+            font-size: 16px;
+        }
+        .top-picks {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #f8f8f8;
+        }
+        .top-picks h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .book-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .book-card {
+            background: white;
+            padding: 15px;
+            width: 200px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .book-card:hover {
+            transform: scale(1.05);
+        }
+        .book-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .book-card h3 {
+            font-size: 1.2rem;
+            margin: 10px 0 5px;
+        }
+        .book-card p {
+            font-size: 1rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <i class="fas fa-calendar-alt"></i>
+        <a href="#">Celebrate Women’s History</a>
+        <span>Discover compelling nonfiction reads > </span>
+    </div>
+    
+    <div class="navbar">
+        <div class="logo">Book<span>buzz</span></div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="searchh.html">Search Your Genres</a>
+            <a href="booklist.html">Book List</a>
+            <a href="toppicks.html">Top Picks</a>
+            <a href="about.html">About</a>
+        </div>
+    </div>
+
+    <section class="top-picks">
+        <h2>Top Fiction Picks</h2>
+        <div class="book-container">
+            <div class="book-card">
+                <img src="https://m.media-amazon.com/images/I/71O2XIytdqL._UF1000,1000_QL80_.jpg" alt="Fiction Book 1">
+                <h3>Crime And Punishment</h3>
+                <p>Fyodor Dostoevsky</p>
+            </div>
+            <div class="book-card">
+                <img src="https://m.media-amazon.com/images/I/61I24wOsn8L.jpg" alt="Fiction Book 2">
+                <h3>The Hunger Games</h3>
+                <p>Suzanne Collins</p>
+            </div>
+            <div class="book-card">
+                <img src="https://bookstech.in/cdn/shop/files/thebookthief.jpg?v=1713166733" alt="Fiction Book 3">
+                <h3>The Book Thief</h3>
+                <p>Markus Zusak</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="top-picks">
+        <h2>Top Mystery Picks</h2>
+        <div class="book-container">
+            <div class="book-card">
+                <img src="https://m.media-amazon.com/images/I/81Y9w3D1MgL.jpg" alt="Mystery Book 1">
+                <h3>In Cold Blood</h3>
+                <p>Truman Capote</p>
+            </div>
+            <div class="book-card">
+                <img src="https://miro.medium.com/v2/resize:fit:634/1*im40tPqX4THFY1rMXfFQPw.jpeg" alt="Mystery Book 2">
+                <h3>Gone Girl</h3>
+                <p>Gillian Flynn</p>
+            </div>
+            <div class="book-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/f/ff/Firm_ver2.jpg" alt="Mystery Book 3">
+                <h3>The Firm</h3>
+                <p>Robin Waterfield</p>
+            </div>
+        </div>
+    </section>
+
+    <br>
+    <br>
+    <footer style="background-color: #f4f1e8; color: black; padding: 40px;">
+        <div style="display: flex; justify-content: space-between; max-width: 80%; margin: auto;">
+            <div>
+                <h3 style="margin-bottom: 10px;">COMPANY</h3>
+                <p><a href="#" style="color: black; text-decoration: none;">About us</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Careers</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Terms</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Privacy</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Interest-Based Ads</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Ad Preferences</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Help</a></p>
+            </div>
+            <div>
+                <h3 style="margin-bottom: 10px;">WORK WITH US</h3>
+                <p><a href="#" style="color: black; text-decoration: none;">Authors</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Advertise</a></p>
+                <p><a href="#" style="color: black; text-decoration: none;">Authors & Ads Blog</a></p>
+            </div>
+            <div>
+                <h3 style="margin-bottom: 10px;">CONNECT</h3>
+                <p>
+                    <a href="#" style="color: black; margin: 0 5px;">Facebook</a> |
+                    <a href="#" style="color: black; margin: 0 5px;">Twitter</a> |
+                    <a href="#" style="color: black; margin: 0 5px;">Instagram</a> |
+                    <a href="#" style="color: black; margin: 0 5px;">LinkedIn</a>
+                </p>
+            </div>
+            <div style="text-align: right;">
+                <img src="C:\users\saksh\Downloads\WhatsApp Image 2025-03-19 at 7.44.08 PM.jpeg" alt="Download on the App on App Store" style="width: 200px; margin-bottom: 10px;">
+                <br>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 20px;">
+            <p>&copy; 2025 BookBuzz, Inc.</p>
+        </div>
+    </footer>
+</html>

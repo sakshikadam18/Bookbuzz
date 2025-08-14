@@ -1,0 +1,96 @@
+about.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookBuzz - Book Reviews</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        
+  #reviews {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  table {
+    border-collapse: collapse;
+    background: #f5e6ca;
+    min-width: 70%;
+    max-width: 90%;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+  }
+
+  th {
+    background-color: #e0c097;
+    color: #333;
+  }
+
+        body { margin: 0; font-family: Arial, sans-serif; }
+        .header { background-color: #d2b48c; display: flex; align-items: center; justify-content: center; padding: 10px 20px; text-align: center; }
+        .header i { font-size: 20px; margin-right: 10px; }
+        .header a { text-decoration: none; color: black; font-weight: bold; margin-right: 10px; }
+        .navbar { display: flex; align-items: center; background-color: #f4f1e8; padding: 10px 20px; }
+        .logo { font-size: 24px; font-weight: bold; color: #5a3e2b; margin-right: 20px; }
+        .logo span { color: #b0835a; }
+        .nav-links { display: flex; gap: 15px; flex-grow: 1; }
+        .nav-links a { text-decoration: none; color: #5a3e2b; font-size: 16px; }
+        .reviews-container { text-align: center; padding: 30px; }
+        select { padding: 10px; margin-bottom: 20px; font-size: 16px; }
+        .review-box { border: 1px solid #ddd; padding: 15px; margin-bottom: 10px; border-radius: 5px; background: #f5e6ca; max-width: 600px; margin: auto; }
+        .social-media, footer { background-color: #d2b48c; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <i class="fas fa-calendar-alt"></i>
+        <a href="#">Celebrate Women’s History</a>
+    </div>
+    <div class="navbar">
+        <div class="logo">Book<span>buzz</span></div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="searchh.html">Search Your Genres</a>
+            <a href="booklist.html">Book List</a>
+            <a href="toppicks.html">Top Picks</a>
+            <a href="about.html">About</a>
+        </div>
+    </div>
+    
+    <div class="reviews-container">
+        <h2>Book Reviews</h2>
+        <label for="bookSelector">Choose a Book:</label>
+        <select id="bookSelector" onchange="displayReviews(this.value)">
+            <option value="all">All Books</option>
+        </select>
+        <div id="reviews"></div>
+    </div>
+    
+    <script src="reviewss.js"></script>
+</body>
+</html>
+
+    
+    <div class="social-media">
+        <h3>Connect With Us</h3>
+        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/?lang=en"><i class="fab fa-twitter"></i></a>
+        <a href="https://in.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 BookBuzz, Inc.</p>
+    </footer>
+</body>
+</html>
+ 
